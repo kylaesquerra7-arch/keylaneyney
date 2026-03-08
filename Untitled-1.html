@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> LCNHS Badminton Team </title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f6f8;
+}
+
+header{
+background:#280f8f;
+color:white;
+text-align:center;
+padding:25px;
+}
+
+nav{
+background:#55b6f6;
+display:flex;
+justify-content:center;
+}
+
+nav a{
+color:white;
+padding:15px 20px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+background:#3557ae;
+}
+
+.hero{
+background:url("https://scontent.fmnl4-7.fna.fbcdn.net/v/t1.15752-9/454647747_1047152230264249_1432783404999958609_n.png?_nc_cat=108&ccb=1-7&_nc_sid=9f807c&_nc_ohc=V4xgqe7Mr5YQ7kNvwE2M_Vy&_nc_oc=AdlBbAPWYABdfMjx-nyZ0vXcXsIs7wnKszfwYYaVgm-M16AFJOIb7bxjpyv4QLiFXFk&_nc_zt=23&_nc_ht=scontent.fmnl4-7.fna&_nc_ss=8&oh=03_Q7cD4wGFvqjB0g4lPdtdgVme4yQygCpYkWs0hqRkCIFJGpQ4xA&oe=69D3C5FD") center/cover no-repeat;
+height:380px;
+display:flex;
+align-items:center;
+justify-content:center;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+background:rgba(0,0,0,0.5);
+padding:20px;
+border-radius:10px;
+}
+
+.container{
+max-width:1000px;
+margin:auto;
+padding:40px;
+}
+
+/* Wider schedule section so the table has more horizontal space */
+.container#schedule {
+  max-width:1200px;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:25px;
+}
+
+.about img{
+width:100%;
+border-radius:10px;
+margin-top:15px;
+}
+
+.players{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+overflow:hidden;
+text-align:center;
+}
+
+.card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.card h3{
+margin:10px 0 5px 0;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:15px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+height:200px;
+object-fit:cover;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+margin-top:20px;
+}
+
+table, th, td{
+border:1px solid #ccc;
+}
+
+th, td{
+padding:10px;
+text-align:center;
+}
+
+footer{
+background:#0b3d2e;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🏸 School Badminton Team</h1>
+<p>Speed • Skill • Strategy</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#players">Players</a>
+<a href="#gallery">Gallery</a>
+<a href="#schedule">Schedule</a>
+</nav>
+
+<section class="hero">
+<h1>Welcome to Our Badminton Team</h1>
+</section>
+
+<div class="container about" id="about">
+<h2 class="section-title">About Badminton</h2>
+<p>
+Badminton is a fast-paced racket sport that requires agility, speed,
+and strategy. Our school badminton team trains regularly to improve
+skills, teamwork, and sportsmanship while competing in interschool tournaments.
+</p>
+
+<img src="https://scontent-mnl3-3.xx.fbcdn.net/v/t1.15752-9/550236112_804526672154353_8249124881860881036_n.jpg?stp=dst-jpg_s2048x2048_tt6&_nc_cat=109&ccb=1-7&_nc_sid=9f807c&_nc_ohc=m4uDJEUgqdoQ7kNvwGoEAPv&_nc_oc=AdkNyKS00enJ1YHINdnWSOadhw3I354oiHjcGU2SusCq0y2DT0gypakdyqHTs609GTI&_nc_zt=23&_nc_ht=scontent-mnl3-3.xx&_nc_ss=8&oh=03_Q7cD4wEeacdw0ibjH_CDIS058uzP52yi6b9B2aSMjNCtKtMCyw&oe=69D3CDDD">
+</div>
+
+<div class="container" id="players">
+<h2 class="section-title">Team Players</h2>
+
+<div class="players">
+
+<div class="card">
+<img src="blob:https://www.messenger.com/717339b8-9911-4275-b33a-ab1c8bce4b87" alt="Genchie Salva">
+<h3>Genchie Salva</h3>
+<p>Singles Girls</p>
+</div>
+
+<div class="card">
+<img src="blob:https://www.messenger.com/e34d8aea-2f84-4fab-a10a-6da0ee05d370" alt="Kyla Esquerra and Rich Salva">
+<h3>Kyla Esquerra and Rich Salva</h3>
+<p>Doubles Girls</p>
+</div>
+
+<div class="card">
+<img src="blob:https://www.messenger.com/0e1f3fa0-ecca-4fde-9325-a9c1a8108f0" alt="Romulo Querabo">
+<h3>Romulo Querabo</h3>
+<p>Singles Boys</p>
+</div>
+
+<div class="card">
+<img src="blob:https://www.messenger.com/d9541adc-b0b8-45c4-ab39-8ba6e7fd2996" alt="Clint Mapa and Erl Cabile">
+<h3>Clint Mapa and Erl Cabile</h3>
+<p>Doubles Boys</p>
+</div>
+
+</div>
+</div>
+
+<div class="container" id="gallery">
+<h2 class="section-title">Training Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://scontent.fmnl4-7.fna.fbcdn.net/v/t1.15752-9/462550603_575330928259918_6326711686260960411_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=9f807c&_nc_ohc=mVFCRAplTuAQ7kNvwHGytOn&_nc_oc=Adks4sqFt1zvt-jmUvOtFyOCHKbMBntIVgXKkr-fzCBOneVnf7VB-RoGXavcBJiIv0Y&_nc_zt=23&_nc_ht=scontent.fmnl4-7.fna&_nc_ss=8&oh=03_Q7cD4wGeDutbntPc1QMJzM-_QSE_XjIJVJrFqlghyaf7g8RWAw&oe=69D3C1CC">
+<img src="https://scontent-mnl3-1.xx.fbcdn.net/v/t1.15752-9/553498517_2029810351187551_6097345918941885346_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=9f807c&_nc_ohc=smpLzLbG2ugQ7kNvwEP2mS7&_nc_oc=Adl4ZeWXXWwQEbCV7x4k7iJMr9ar61h1-FWVvVeFT5zwH_9z9zcdDBu1mOa2Dl-zWn0&_nc_zt=23&_nc_ht=scontent-mnl3-1.xx&_nc_ss=8&oh=03_Q7cD4wGNGAqArlSVrw2jbLWCqQumG4y0n_b18OI1Wh6lYc2mDg&oe=69D3E605">
+<img src="https://scontent.fmnl4-1.fna.fbcdn.net/v/t1.15752-9/537566051_777971705179297_2449820201273435504_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=9f807c&_nc_ohc=Uu5l9_6csG4Q7kNvwFxzZhK&_nc_oc=AdlD9EItt3NkQPwD2b83I799hs3sfObbTy9Fg77T1902J9mcQUzkCqEWaXWEBQ-E4JU&_nc_zt=23&_nc_ht=scontent.fmnl4-1.fna&_nc_ss=8&oh=03_Q7cD4wGKDjwBlscU2RCqUWv5dg_ccJWxBcoy6m0D-qj9MHZ-jg&oe=69D3D5EF">
+<img src="https://www.messenger.com/bead2f29-2da3-408f-8589-afd3b6f5f555">
+
+</div>
+</div>
+
+<div class="container" id="schedule">
+<h2 class="section-title">Training Schedule</h2>
+
+<table>
+<tr>
+<th>Day</th>
+<th>Time</th>
+<th>Location</th>
+</tr>
+
+<tr>
+<td>Monday</td>
+<td>4:00 PM - 6:00 PM</td>
+<td>School Gym</td>
+</tr>
+
+<tr>
+<td>Wednesday</td>
+<td>4:00 PM - 6:00 PM</td>
+<td>School Gym</td>
+</tr>
+
+<tr>
+<td>Friday</td>
+<td>4:00 PM - 6:00 PM</td>
+<td>School Gym</td>
+</tr>
+
+</table>
+</div>
+
+<footer>
+<p>© 2025-2026 School Badminton Team</p>
+</footer>
+
+</body>
+</html>
+
